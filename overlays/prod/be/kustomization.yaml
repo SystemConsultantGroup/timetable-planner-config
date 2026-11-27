@@ -8,4 +8,4 @@ resources:
 images:
 - name: scgskku/timetable-planner-be
   newName: scgskku/timetable-planner-be-prod
-  newTag: 7cb50cfa22bf6ed5a3d853f7094837cbea09925a
+  newTag: d29c0da80207de2b6300fce13b2a2f3c88db802c
