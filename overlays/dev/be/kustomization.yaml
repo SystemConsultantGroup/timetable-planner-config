@@ -14,4 +14,4 @@ patches:
 images:
 - name: scgskku/timetable-planner-be
   newName: scgskku/timetable-planner-be-dev
-  newTag: 84ff7e23e8a3a617e434bd1fbd1de7dbb8ce722b
+  newTag: 4b865465d61076b5c2045fcceb14132fe921b1ad
